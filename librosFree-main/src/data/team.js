@@ -1,7 +1,7 @@
 export const teamSectionInfo = {
   kicker: 'Nuestro equipo',
   heading: 'Detrás de cada historia, hay un equipo',
-  description: 'Somos un equipo comprometido con la promoción de la lectura, la cultura y el acceso gratuito al conocimiento. A través de LibrosFree buscamos acercar la literatura a más adolescentes y jóvenes'
+  description: 'Somos un equipo comprometido con la promoción de la lectura, la cultura y el acceso gratuito al conocimiento. A través de LibrosFree buscamos acercar la literatura a más adolescentes y jóvenes.'
 };
 
 export const teamMembers = [
@@ -9,36 +9,36 @@ export const teamMembers = [
     id: 'member-1',
     fullName: 'Estrellita De Los Angeles Yovera Araujo',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './images/integrante/integrante6.jpeg'
+    photo: './images/integrantes/integrante6.jpeg'
   },
   {
     id: 'member-2',
     fullName: 'Shelly Sthefanny Leiva Gaona',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './images/integrante/integrante3.jpeg'
+    photo: './images/integrantes/integrante3.jpeg'
   },
   {
     id: 'member-3',
     fullName: 'Sarita Martinez Gonzáles',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './images/integrante/integrante5.jpeg'
+    photo: './images/integrantes/integrante5.jpeg'
   },
   {
     id: 'member-4',
     fullName: 'Orlando Daniel Torres Matta',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './images/integrante/integrante1.jpeg'
+    photo: './images/integrantes/integrante1.jpeg'
   },
   {
     id: 'member-5',
     fullName: 'Jhack Zavaleta Leon',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './images/integrante/integrante2.jpeg'
+    photo: './images/integrantes/integrante2.jpeg'
   },
   {
     id: 'member-6',
     fullName: 'Marcos Antonio Vilca Quito',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './images/integrante/integrante4.svg'
+    photo: './images/integrantes/integrante4.svg'
   }
 ];
