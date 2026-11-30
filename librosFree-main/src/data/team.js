@@ -9,36 +9,36 @@ export const teamMembers = [
     id: 'member-1',
     fullName: 'Estrellita De Los Angeles Yovera Araujo',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './public/images/integrantes/integrante6.jpeg'
+    photo: '/libros-free/public/images/integrantes/integrante6.jpeg'
   },
   {
     id: 'member-2',
     fullName: 'Shelly Sthefanny Leiva Gaona',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './public/images/integrantes/integrante3.jpeg'
+    photo: '/libros-free/public/images/integrantes/integrante3.jpeg'
   },
   {
     id: 'member-3',
     fullName: 'Sarita Martinez Gonzáles',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './public/images/integrantes/integrante5.jpeg'
+    photo: '/libros-free/public/images/integrantes/integrante5.jpeg'
   },
   {
     id: 'member-4',
     fullName: 'Orlando Daniel Torres Matta',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './public/images/integrantes/integrante1.jpeg'
+    photo: '/libros-free/public/images/integrantes/integrante1.jpeg'
   },
   {
     id: 'member-5',
     fullName: 'Jhack Zavaleta Leon',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './public/images/integrantes/integrante2.jpeg'
+    photo: '/libros-free/public/images/integrantes/integrante2.jpeg'
   },
   {
     id: 'member-6',
     fullName: 'Marcos Antonio Vilca Quito',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './public/images/integrantes/integrante4.svg'
+    photo: '/libros-free/public/images/integrantes/integrante4.svg'
   }
 ];
