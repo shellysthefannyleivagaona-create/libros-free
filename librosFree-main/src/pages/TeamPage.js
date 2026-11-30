@@ -19,10 +19,11 @@ export function renderTeamPage() {
             <article class="team-card">
               <div class="team-photo-wrap">
                 <img
-                  src="${member.photo}"
-                  alt="Espacio reservado para fotografía de ${member.fullName}"
+                  src="/librosFree-main/images/integrante/${member.photo.split('/').pop()}"
+                  alt="Fotografía de ${member.fullName}"
                   loading="lazy"
                   style="width:100%;height:100%;object-fit:cover;"
+                  onerror="this.style.display='none';"
                 />
               </div>
               <span style="font-size:0.72rem;font-weight:700;color:var(--color-text-muted);letter-spacing:0.06em;text-transform:uppercase;display:block;margin-bottom:0.25rem;">
@@ -39,4 +40,3 @@ export function renderTeamPage() {
     </section>
   `;
 }
-
