@@ -19,7 +19,7 @@ export function renderNavbar(activeSection) {
     <header class="site-header" id="siteHeader">
       <div class="container header-inner">
         <a href="#inicio" class="brand-logo" data-nav="inicio" aria-label="Ir al inicio de LibrosFree">
-          <img src="./src/assets/images/logo-librosfree.svg" alt="Logotipo LibrosFree" class="brand-logo-icon" />
+          <img src="/libros-free/public/images/Insignia.png" alt="Insignia de la institución" class="brand-logo-icon" />
           <div class="brand-text-wrap">
             <span class="brand-name">LIBROS<span>FREE</span></span>
             <span class="brand-tagline">Un mundo de historias al alcance de todos</span>
@@ -64,7 +64,7 @@ export function renderNavbar(activeSection) {
     <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menú móvil">
       <div class="mobile-drawer-header">
         <div class="brand-logo">
-          <img src="./src/assets/images/logo-librosfree.svg" alt="Logo" class="brand-logo-icon" />
+          <img src="/libros-free/public/images/Insignia.png" alt="Insignia de la institución" class="brand-logo-icon" />
           <div class="brand-text-wrap">
             <span class="brand-name">LIBROS<span>FREE</span></span>
           </div>
@@ -125,11 +125,10 @@ export function renderNavbar(activeSection) {
         ${readingCount ? `<span class="bottom-bar-badge">${readingCount}</span>` : ''}
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 0 3-3h7z"/>
         </svg>
         <span>Mi lectura</span>
       </button>
     </nav>
   `;
 }
-
