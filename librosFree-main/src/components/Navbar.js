@@ -19,7 +19,7 @@ export function renderNavbar(activeSection) {
     <header class="site-header" id="siteHeader">
       <div class="container header-inner">
         <a href="#inicio" class="brand-logo" data-nav="inicio" aria-label="Ir al inicio de LibrosFree">
-          <img src="/libros-free/public/images/integrantes/Insignia.png" alt="Insignia de la institución" class="brand-logo-icon" />
+          <img src="/libros-free/public/images/%20insignia.png" alt="Insignia de la institución" class="brand-logo-icon" />
           <div class="brand-text-wrap">
             <span class="brand-name">LIBROS<span>FREE</span></span>
             <span class="brand-tagline">Un mundo de historias al alcance de todos</span>
@@ -64,7 +64,7 @@ export function renderNavbar(activeSection) {
     <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menú móvil">
       <div class="mobile-drawer-header">
         <div class="brand-logo">
-          <img src="/libros-free/public/images/integrantes/Insignia.png" alt="Insignia de la institución" class="brand-logo-icon" />
+          <img src="/libros-free/public/images/%20insignia.png" alt="Insignia de la institución" class="brand-logo-icon" />
           <div class="brand-text-wrap">
             <span class="brand-name">LIBROS<span>FREE</span></span>
           </div>
