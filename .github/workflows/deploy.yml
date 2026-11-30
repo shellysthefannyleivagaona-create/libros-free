@@ -1,6 +1,6 @@
 name: Publicar LIBROSFREE
 
-"on":
+on:
   push:
     branches:
       - main
@@ -11,19 +11,18 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
   deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Descargar proyecto
         uses: actions/checkout@v4
+
+      - name: Verificar archivos
+        run: |
+          ls -la
+          ls -la LibrosFree-main
+          test -f LibrosFree-main/index.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5
@@ -31,7 +30,7 @@ jobs:
       - name: Preparar archivos
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./LibrosFree-main
+          path: LibrosFree-main
 
       - name: Publicar biblioteca
         id: deployment
