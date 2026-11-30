@@ -9,8 +9,8 @@ export const teamMembers = [
     id: 'member-1',
     fullName: 'Estrellita De Los Angeles Yovera Araujo',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: './images/integrantes/integrante6.jpeg.'
-  }
+    photo: './images/integrantes/integrante6.jpeg'
+  },
   {
     id: 'member-2',
     fullName: 'Shelly Sthefanny Leiva Gaona',
@@ -35,11 +35,10 @@ export const teamMembers = [
     role: 'Integrante del Proyecto LibrosFree',
     photo: './images/integrante/integrante2.jpeg'
   },
-    {
+  {
     id: 'member-6',
     fullName: 'Marcos Antonio Vilca Quito',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: '.images/integrante/integrante4.svg'
+    photo: './images/integrante/integrante4.svg'
   }
 ];
-
