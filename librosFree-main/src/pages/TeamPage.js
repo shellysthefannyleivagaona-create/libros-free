@@ -13,28 +13,25 @@ export function renderTeamPage() {
         </div>
 
         <div class="team-grid">
-          ${teamMembers
-            .map(
-              (member, idx) => `
+          ${teamMembers.map((member, idx) => `
             <article class="team-card">
               <div class="team-photo-wrap">
                 <img
-                  src="/librosFree-main/images/integrante/${member.photo.split('/').pop()}"
+                  src="${member.photo}"
                   alt="Fotografía de ${member.fullName}"
                   loading="lazy"
                   style="width:100%;height:100%;object-fit:cover;"
-                  onerror="this.style.display='none';"
                 />
               </div>
+
               <span style="font-size:0.72rem;font-weight:700;color:var(--color-text-muted);letter-spacing:0.06em;text-transform:uppercase;display:block;margin-bottom:0.25rem;">
                 Integrante 0${idx + 1}
               </span>
+
               <h3 class="team-name">${member.fullName}</h3>
               <span class="team-role">${member.role}</span>
             </article>
-          `
-            )
-            .join('')}
+          `).join('')}
         </div>
       </div>
     </section>
