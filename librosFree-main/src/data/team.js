@@ -39,6 +39,6 @@ export const teamMembers = [
     id: 'member-6',
     fullName: 'Marcos Antonio Vilca Quito',
     role: 'Integrante del Proyecto LibrosFree',
-    photo: '/libros-free/public/images/integrantes/integrante4.svg'
+    photo: '/libros-free/public/images/integrantes/integrante4.jpeg'
   }
 ];
