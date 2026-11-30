@@ -379,19 +379,19 @@ img {
 /* Banner Principal Editorial (Hero) */
 .hero-banner {
   position: relative;
-  background: linear-gradient(135deg, #172554 0%, #0f172a 100%);
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.68), rgba(15, 23, 42, 0.68)),
+    url('/libros-free/public/images/colegio.jpg') center center / cover no-repeat;
   color: var(--color-cream);
   padding: 2.5rem 0 3.2rem;
   overflow: hidden;
   border-bottom: 3px solid var(--color-gold);
-}
-
+}  
 @media (min-width: 960px) {
   .hero-banner {
     padding: 4.2rem 0 4.8rem;
   }
 }
-
 .hero-banner::before {
   content: '';
   position: absolute;
