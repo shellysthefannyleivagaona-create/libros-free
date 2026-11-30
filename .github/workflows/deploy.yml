@@ -28,11 +28,11 @@ jobs:
           node-version: 20
 
       - name: Instalar dependencias
-       working-directory: ./LibrosFree-main
+        working-directory: ./LibrosFree-main
         run: npm install
 
       - name: Construir plataforma
-        working-directory: ./librosfree-main
+        working-directory: ./LibrosFree-main
         run: npm run build -- --base=/libros-free/
 
       - name: Guardar página
