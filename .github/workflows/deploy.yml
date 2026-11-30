@@ -28,7 +28,7 @@ jobs:
           node-version: 20
 
       - name: Instalar dependencias
-        working-directory: ./librosfree-main
+       working-directory: ./LibrosFree-main
         run: npm install
 
       - name: Construir plataforma
@@ -38,7 +38,7 @@ jobs:
       - name: Guardar página
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./librosfree-main/dist
+          path: ./LibrosFree-main/dist
 
   deploy:
     needs: build
