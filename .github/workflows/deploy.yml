@@ -17,6 +17,10 @@ concurrency:
 
 jobs:
   deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     runs-on: ubuntu-latest
 
     steps:
@@ -25,7 +29,6 @@ jobs:
 
       - name: Verificar archivos
         run: |
-          ls -la
           ls -la librosFree-main
           test -f librosFree-main/index.html
 
@@ -35,7 +38,7 @@ jobs:
       - name: Preparar archivos
         uses: actions/upload-pages-artifact@v3
         with:
-          path: librosFree-main
+          path: ./librosFree-main
 
       - name: Publicar biblioteca
         id: deployment
