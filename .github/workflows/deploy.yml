@@ -17,11 +17,11 @@ concurrency:
 
 jobs:
   deploy:
+    runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
-    runs-on: ubuntu-latest
 
     steps:
       - name: Descargar proyecto
@@ -38,8 +38,11 @@ jobs:
       - name: Preparar archivos
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages
           path: ./librosFree-main
 
       - name: Publicar biblioteca
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
