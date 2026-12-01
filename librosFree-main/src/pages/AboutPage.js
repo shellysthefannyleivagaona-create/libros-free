@@ -15,7 +15,7 @@ export function renderAboutPage() {
             <span style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-gold);font-weight:700;">¿Quiénes somos?</span>
             <h3 style="font-size:1.35rem;margin:0.4rem 0 0.75rem;">Estudiantes que promueven la lectura</h3>
             <p style="font-size:1rem;line-height:1.65;color:var(--color-cream);">
-              Somos estudiantes de la I.E. Alejandro Sánchez Arteaga y, con el apoyo de nuestro profesor Franklin, del área de Educación para el Trabajo (EPT), estamos elaborando un proyecto de club de lectura a través de esta página web.
+              Somos estudiantes de la I.E. Alejandro Sánchez Arteaga y, con el apoyo de nuestro profesor Frankli, del área de Educación para el Trabajo (EPT), estamos elaborando un proyecto de club de lectura a través de esta página web.
             </p>
           </div>
 
