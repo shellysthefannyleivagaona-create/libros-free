@@ -4,7 +4,7 @@ export function renderAboutPage() {
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">Nuestra identidad</span>
-          <h1 class="section-title">conoce nuestro proyecto</h1>
+          <h1 class="section-title">sobre nosotros</h1>
           <p class="section-subtitle">
             Conoce nuestro proyecto de club de lectura y cómo buscamos fomentar el hábito lector mediante la tecnología.
           </p>
